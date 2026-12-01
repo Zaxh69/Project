@@ -23,7 +23,7 @@ local function call(action, ...)
     local ok, result = pcall(function()
         return remote:InvokeServer(action, table.unpack(args, 1, args.n))
     end)
-    if not ok then warn("[F3X] "..action.." cant nigger something wrong: "..tostring(result)) end
+    if not ok then warn("[F3X] "..action.." something wrong : "..tostring(result)) end
     return ok, result
 end
 
@@ -40,32 +40,32 @@ local DATA = {
         shape = "Block",
         textures = {
             {
-                face = Enum.NormalId.Left, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Left, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture6",
             },
             {
-                face = Enum.NormalId.Right, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Right, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture",
             },
             {
-                face = Enum.NormalId.Front, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Front, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture2",
             },
             {
-                face = Enum.NormalId.Bottom, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Bottom, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture4",
             },
             {
-                face = Enum.NormalId.Back, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Back, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture5",
             },
             {
-                face = Enum.NormalId.Top, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Top, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture3",
             },
@@ -83,32 +83,32 @@ local DATA = {
         shape = "Block",
         textures = {
             {
-                face = Enum.NormalId.Left, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Left, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture6",
             },
             {
-                face = Enum.NormalId.Right, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Right, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture",
             },
             {
-                face = Enum.NormalId.Front, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Front, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture2",
             },
             {
-                face = Enum.NormalId.Top, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Top, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture3",
             },
             {
-                face = Enum.NormalId.Back, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Back, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture5",
             },
             {
-                face = Enum.NormalId.Bottom, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Bottom, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture4",
             },
@@ -126,32 +126,32 @@ local DATA = {
         shape = "Block",
         textures = {
             {
-                face = Enum.NormalId.Left, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Left, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture6",
             },
             {
-                face = Enum.NormalId.Right, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Right, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture",
             },
             {
-                face = Enum.NormalId.Front, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Front, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture2",
             },
             {
-                face = Enum.NormalId.Bottom, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Bottom, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture4",
             },
             {
-                face = Enum.NormalId.Back, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Back, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture5",
             },
             {
-                face = Enum.NormalId.Top, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Top, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture3",
             },
@@ -169,32 +169,32 @@ local DATA = {
         shape = "Block",
         textures = {
             {
-                face = Enum.NormalId.Left, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Left, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture6",
             },
             {
-                face = Enum.NormalId.Right, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Right, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture",
             },
             {
-                face = Enum.NormalId.Front, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Front, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture2",
             },
             {
-                face = Enum.NormalId.Bottom, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Bottom, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture4",
             },
             {
-                face = Enum.NormalId.Back, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Back, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture5",
             },
             {
-                face = Enum.NormalId.Top, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Top, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture3",
             },
@@ -212,32 +212,32 @@ local DATA = {
         shape = "Block",
         textures = {
             {
-                face = Enum.NormalId.Left, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Left, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture6",
             },
             {
-                face = Enum.NormalId.Right, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Right, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture",
             },
             {
-                face = Enum.NormalId.Front, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Front, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture2",
             },
             {
-                face = Enum.NormalId.Bottom, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Bottom, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture4",
             },
             {
-                face = Enum.NormalId.Back, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Back, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture5",
             },
             {
-                face = Enum.NormalId.Top, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Top, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture3",
             },
@@ -255,32 +255,32 @@ local DATA = {
         shape = "Block",
         textures = {
             {
-                face = Enum.NormalId.Left, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Left, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture6",
             },
             {
-                face = Enum.NormalId.Right, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Right, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture",
             },
             {
-                face = Enum.NormalId.Front, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Front, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture2",
             },
             {
-                face = Enum.NormalId.Bottom, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Bottom, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture4",
             },
             {
-                face = Enum.NormalId.Back, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Back, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture5",
             },
             {
-                face = Enum.NormalId.Top, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Top, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture3",
             },
@@ -298,32 +298,32 @@ local DATA = {
         shape = "Block",
         textures = {
             {
-                face = Enum.NormalId.Left, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Left, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture6",
             },
             {
-                face = Enum.NormalId.Right, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Right, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture",
             },
             {
-                face = Enum.NormalId.Front, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Front, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture2",
             },
             {
-                face = Enum.NormalId.Bottom, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Bottom, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture4",
             },
             {
-                face = Enum.NormalId.Back, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Back, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture5",
             },
             {
-                face = Enum.NormalId.Top, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Top, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture3",
             },
@@ -341,32 +341,32 @@ local DATA = {
         shape = "Block",
         textures = {
             {
-                face = Enum.NormalId.Left, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Left, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture6",
             },
             {
-                face = Enum.NormalId.Right, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Right, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture",
             },
             {
-                face = Enum.NormalId.Front, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Front, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture2",
             },
             {
-                face = Enum.NormalId.Bottom, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Bottom, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture4",
             },
             {
-                face = Enum.NormalId.Back, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Back, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture5",
             },
             {
-                face = Enum.NormalId.Top, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                face = Enum.NormalId.Top, texture = "rbxassetid://527885918",
                 transparency = 0.00000, u = 2.00000, v = 2.00000,
                 ou = 0.00000, ov = 0.00000, name = "Texture3",
             },
@@ -403,31 +403,22 @@ for i, data in ipairs(DATA) do
         created[i] = part
         call("SetName", {part}, data.name)
     else
-        warn("cant")
+        warn("err")
     end
-    pause()
 end
 
 for i, data in ipairs(DATA) do
     local part = created[i]
     if part then call("SyncResize", {{Part = part, CFrame = data.cf, Size = data.size}}) end
-    pause()
 end
+
+local textureFacesDone = 0
+local textureFacesFailed = 0
 
 for i, data in ipairs(DATA) do
     local part = created[i]
-    if part then
-        call("SyncColor", {{Part = part, Color = data.color, UnionColoring = false}})
-        call("SyncMaterial", {{Part = part, Material = data.material, Transparency = data.transparency, Reflectance = data.reflectance}})
-        call("SyncAnchor", {{Part = part, Anchored = data.anchored}})
-        call("SyncCollision", {{Part = part, CanCollide = data.collide}})
-    end
-    pause()
-end
 
-for i, data in ipairs(DATA) do
-    local part = created[i]
-    if part and data.textures then
+    if part and data.textures and #data.textures > 0 and not (data.fire and data.fire.enabled) then
         for _, tex in ipairs(data.textures) do
             local createOK = call("CreateTextures", {{
                 Part = part,
@@ -436,7 +427,7 @@ for i, data in ipairs(DATA) do
             }})
 
             if createOK then
-                call("SyncTexture", {{
+                local syncOK = call("SyncTexture", {{
                     Part = part,
                     Face = tex.face,
                     TextureType = "Texture",
@@ -447,11 +438,27 @@ for i, data in ipairs(DATA) do
                     OffsetStudsU = tex.ou,
                     OffsetStudsV = tex.ov
                 }})
+
+                if syncOK then
+                    textureFacesDone = textureFacesDone + 1
+                else
+                    textureFacesFailed = textureFacesFailed + 1
+                end
+            else
+                textureFacesFailed = textureFacesFailed + 1
             end
-            pause()
         end
     end
-    pause()
+end
+
+for i, data in ipairs(DATA) do
+    local part = created[i]
+    if part then
+        call("SyncColor", {{Part = part, Color = data.color, UnionColoring = false}})
+        call("SyncMaterial", {{Part = part, Material = data.material, Transparency = data.transparency, Reflectance = data.reflectance}})
+        call("SyncAnchor", {{Part = part, Anchored = data.anchored}})
+        call("SyncCollision", {{Part = part, CanCollide = data.collide}})
+    end
 end
 
 for i, data in ipairs(DATA) do
@@ -473,5 +480,4 @@ for i, data in ipairs(DATA) do
             }})
         end
     end
-    pause()
 end
