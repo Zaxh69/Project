@@ -1,0 +1,477 @@
+local Players = game:GetService("Players")
+local Workspace = game:GetService("Workspace")
+local player = Players.LocalPlayer
+local char = player.Character or player.CharacterAdded:Wait()
+local backpack = player:WaitForChild("Backpack")
+
+local function getf3x()
+    for _, v in ipairs(backpack:GetChildren()) do
+        if v:FindFirstChild("SyncAPI") then return v end
+    end
+    for _, v in ipairs(char:GetChildren()) do
+        if v:FindFirstChild("SyncAPI") then return v end
+    end
+    return nil
+end
+
+local f3x = getf3x()
+if not f3x then warn("Where the Ef3Ex?") return end
+local remote = f3x.SyncAPI:WaitForChild("ServerEndpoint")
+
+local function call(action, ...)
+    local args = table.pack(...)
+    local ok, result = pcall(function()
+        return remote:InvokeServer(action, table.unpack(args, 1, args.n))
+    end)
+    if not ok then warn("[F3X] "..action.." cant nigger something wrong: "..tostring(result)) end
+    return ok, result
+end
+
+local DATA = {
+    {
+        name = "Part3",
+        kind = "Part",
+        size = Vector3.new(2.00100,63.00000,138.00000),
+        cf = CFrame.new(56.00000,29.50000,34.00000,1.00000,0.00000,0.00000,0.00000,1.00000,0.00000,0.00000,0.00000,1.00000),
+        color = Color3.new(0.63922,0.63529,0.64706),
+        material = Enum.Material.Plastic,
+        transparency = 0.00000, reflectance = 0.00000,
+        anchored = true, collide = true,
+        shape = "Block",
+        textures = {
+            {
+                face = Enum.NormalId.Left, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture6",
+            },
+            {
+                face = Enum.NormalId.Right, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture",
+            },
+            {
+                face = Enum.NormalId.Front, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture2",
+            },
+            {
+                face = Enum.NormalId.Bottom, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture4",
+            },
+            {
+                face = Enum.NormalId.Back, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture5",
+            },
+            {
+                face = Enum.NormalId.Top, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture3",
+            },
+        },
+    },
+    {
+        name = "Part6",
+        kind = "Part",
+        size = Vector3.new(93.00100,2.00000,2.00000),
+        cf = CFrame.new(8.50000,60.00000,102.00000,1.00000,0.00000,0.00000,0.00000,1.00000,0.00000,0.00000,0.00000,1.00000),
+        color = Color3.new(0.63922,0.63529,0.64706),
+        material = Enum.Material.Plastic,
+        transparency = 0.40000, reflectance = 0.00000,
+        anchored = true, collide = true,
+        shape = "Block",
+        textures = {
+            {
+                face = Enum.NormalId.Left, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture6",
+            },
+            {
+                face = Enum.NormalId.Right, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture",
+            },
+            {
+                face = Enum.NormalId.Front, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture2",
+            },
+            {
+                face = Enum.NormalId.Top, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture3",
+            },
+            {
+                face = Enum.NormalId.Back, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture5",
+            },
+            {
+                face = Enum.NormalId.Bottom, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture4",
+            },
+        },
+    },
+    {
+        name = "Part",
+        kind = "Part",
+        size = Vector3.new(24.00100,61.00000,2.00000),
+        cf = CFrame.new(43.00000,28.50000,102.00000,1.00000,0.00000,0.00000,0.00000,1.00000,0.00000,0.00000,0.00000,1.00000),
+        color = Color3.new(0.63922,0.63529,0.64706),
+        material = Enum.Material.Plastic,
+        transparency = 0.00000, reflectance = 0.00000,
+        anchored = true, collide = true,
+        shape = "Block",
+        textures = {
+            {
+                face = Enum.NormalId.Left, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture6",
+            },
+            {
+                face = Enum.NormalId.Right, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture",
+            },
+            {
+                face = Enum.NormalId.Front, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture2",
+            },
+            {
+                face = Enum.NormalId.Bottom, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture4",
+            },
+            {
+                face = Enum.NormalId.Back, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture5",
+            },
+            {
+                face = Enum.NormalId.Top, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture3",
+            },
+        },
+    },
+    {
+        name = "Part10",
+        kind = "Part",
+        size = Vector3.new(94.00100,64.00000,2.00000),
+        cf = CFrame.new(8.00000,30.00000,-35.00000,1.00000,0.00000,0.00000,0.00000,1.00000,0.00000,0.00000,0.00000,1.00000),
+        color = Color3.new(0.63922,0.63529,0.64706),
+        material = Enum.Material.Plastic,
+        transparency = 0.00000, reflectance = 0.00000,
+        anchored = true, collide = true,
+        shape = "Block",
+        textures = {
+            {
+                face = Enum.NormalId.Left, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture6",
+            },
+            {
+                face = Enum.NormalId.Right, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture",
+            },
+            {
+                face = Enum.NormalId.Front, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture2",
+            },
+            {
+                face = Enum.NormalId.Bottom, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture4",
+            },
+            {
+                face = Enum.NormalId.Back, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture5",
+            },
+            {
+                face = Enum.NormalId.Top, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture3",
+            },
+        },
+    },
+    {
+        name = "Part9",
+        kind = "Part",
+        size = Vector3.new(96.00000,2.00000,201.00000),
+        cf = CFrame.new(8.40000,-1.00000,64.49997,1.00000,0.00000,0.00000,0.00000,1.00000,0.00000,0.00000,0.00000,1.00000),
+        color = Color3.new(0.63922,0.63529,0.64706),
+        material = Enum.Material.Plastic,
+        transparency = 0.00000, reflectance = 0.00000,
+        anchored = true, collide = true,
+        shape = "Block",
+        textures = {
+            {
+                face = Enum.NormalId.Left, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture6",
+            },
+            {
+                face = Enum.NormalId.Right, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture",
+            },
+            {
+                face = Enum.NormalId.Front, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture2",
+            },
+            {
+                face = Enum.NormalId.Bottom, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture4",
+            },
+            {
+                face = Enum.NormalId.Back, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture5",
+            },
+            {
+                face = Enum.NormalId.Top, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture3",
+            },
+        },
+    },
+    {
+        name = "Part2",
+        kind = "Part",
+        size = Vector3.new(104.00000,2.00000,146.00000),
+        cf = CFrame.new(9.00000,58.10424,33.19074,1.00000,0.00000,0.00000,0.00000,1.00000,0.00000,0.00000,0.00000,1.00000),
+        color = Color3.new(0.63922,0.63529,0.64706),
+        material = Enum.Material.Plastic,
+        transparency = 0.00000, reflectance = 0.00000,
+        anchored = true, collide = true,
+        shape = "Block",
+        textures = {
+            {
+                face = Enum.NormalId.Left, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture6",
+            },
+            {
+                face = Enum.NormalId.Right, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture",
+            },
+            {
+                face = Enum.NormalId.Front, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture2",
+            },
+            {
+                face = Enum.NormalId.Bottom, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture4",
+            },
+            {
+                face = Enum.NormalId.Back, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture5",
+            },
+            {
+                face = Enum.NormalId.Top, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture3",
+            },
+        },
+    },
+    {
+        name = "Part6",
+        kind = "Part",
+        size = Vector3.new(24.00100,61.00000,2.00000),
+        cf = CFrame.new(-25.00000,28.50000,102.00000,1.00000,0.00000,0.00000,0.00000,1.00000,0.00000,0.00000,0.00000,1.00000),
+        color = Color3.new(0.63922,0.63529,0.64706),
+        material = Enum.Material.Plastic,
+        transparency = 0.00000, reflectance = 0.00000,
+        anchored = true, collide = true,
+        shape = "Block",
+        textures = {
+            {
+                face = Enum.NormalId.Left, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture6",
+            },
+            {
+                face = Enum.NormalId.Right, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture",
+            },
+            {
+                face = Enum.NormalId.Front, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture2",
+            },
+            {
+                face = Enum.NormalId.Bottom, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture4",
+            },
+            {
+                face = Enum.NormalId.Back, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture5",
+            },
+            {
+                face = Enum.NormalId.Top, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture3",
+            },
+        },
+    },
+    {
+        name = "Part4",
+        kind = "Part",
+        size = Vector3.new(2.00100,62.00000,138.00000),
+        cf = CFrame.new(-38.00000,29.00000,34.00000,1.00000,0.00000,0.00000,0.00000,1.00000,0.00000,0.00000,0.00000,1.00000),
+        color = Color3.new(0.63922,0.63529,0.64706),
+        material = Enum.Material.Plastic,
+        transparency = 0.00000, reflectance = 0.00000,
+        anchored = true, collide = true,
+        shape = "Block",
+        textures = {
+            {
+                face = Enum.NormalId.Left, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture6",
+            },
+            {
+                face = Enum.NormalId.Right, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture",
+            },
+            {
+                face = Enum.NormalId.Front, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture2",
+            },
+            {
+                face = Enum.NormalId.Bottom, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture4",
+            },
+            {
+                face = Enum.NormalId.Back, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture5",
+            },
+            {
+                face = Enum.NormalId.Top, texture = "rbxthumb://type=Asset&id=527885918&w=420&h=420",
+                transparency = 0.00000, u = 2.00000, v = 2.00000,
+                ou = 0.00000, ov = 0.00000, name = "Texture3",
+            },
+        },
+    },
+    {
+        name = "Part4",
+        kind = "Part",
+        size = Vector3.new(4.00000,1.20000,2.00000),
+        cf = CFrame.new(-34.50002,14.90000,64.50000,1.00000,0.00000,0.00000,0.00000,1.00000,0.00000,0.00000,0.00000,1.00000),
+        color = Color3.new(0.63922,0.63529,0.64706),
+        material = Enum.Material.Plastic,
+        transparency = 1.00000, reflectance = 0.00000,
+        anchored = true, collide = false,
+        shape = "Block",
+        fire = {
+            enabled = true,
+            color = Color3.new(1.00000,0.00000,0.00000),
+            secondaryColor = Color3.new(0.54510,0.31373,0.21569),
+            heat = 10.00000, size = 5.00000,
+        },
+    },
+}
+
+local created = {}
+local function pause() task.wait(0.05) end
+
+for i, data in ipairs(DATA) do
+    local partType = "Normal"
+    if data.shape == "Ball" then partType = "Ball"
+    elseif data.shape == "Cylinder" then partType = "Cylinder" end
+    local ok, part = call("CreatePart", partType, data.cf, Workspace)
+    if ok and typeof(part) == "Instance" then
+        created[i] = part
+        call("SetName", {part}, data.name)
+    else
+        warn("cant")
+    end
+    pause()
+end
+
+for i, data in ipairs(DATA) do
+    local part = created[i]
+    if part then call("SyncResize", {{Part = part, CFrame = data.cf, Size = data.size}}) end
+    pause()
+end
+
+for i, data in ipairs(DATA) do
+    local part = created[i]
+    if part then
+        call("SyncColor", {{Part = part, Color = data.color, UnionColoring = false}})
+        call("SyncMaterial", {{Part = part, Material = data.material, Transparency = data.transparency, Reflectance = data.reflectance}})
+        call("SyncAnchor", {{Part = part, Anchored = data.anchored}})
+        call("SyncCollision", {{Part = part, CanCollide = data.collide}})
+    end
+    pause()
+end
+
+for i, data in ipairs(DATA) do
+    local part = created[i]
+    if part and data.textures then
+        for _, tex in ipairs(data.textures) do
+            local createOK = call("CreateTextures", {{
+                Part = part,
+                Face = tex.face,
+                TextureType = "Texture"
+            }})
+
+            if createOK then
+                call("SyncTexture", {{
+                    Part = part,
+                    Face = tex.face,
+                    TextureType = "Texture",
+                    Texture = tex.texture,
+                    Transparency = tex.transparency,
+                    StudsPerTileU = tex.u,
+                    StudsPerTileV = tex.v,
+                    OffsetStudsU = tex.ou,
+                    OffsetStudsV = tex.ov
+                }})
+            end
+            pause()
+        end
+    end
+    pause()
+end
+
+for i, data in ipairs(DATA) do
+    local part = created[i]
+    if part and data.fire and data.fire.enabled then
+        local createOK = call("CreateDecorations", {{
+            Part = part,
+            DecorationType = "Fire"
+        }})
+
+        if createOK then
+            call("SyncDecorate", {{
+                Part = part,
+                DecorationType = "Fire",
+                Color = data.fire.color,
+                SecondaryColor = data.fire.secondaryColor,
+                Heat = data.fire.heat,
+                Size = data.fire.size
+            }})
+        end
+    end
+    pause()
+end
