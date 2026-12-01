@@ -241,20 +241,6 @@ Made[23].OffsetStudsU = 0.00000
 Made[23].OffsetStudsV = 0.00000
 Made[23].Parent = Made[17]
 
-Made[24] = Instance.new("MeshPart")
-Made[24].Name = "MeshPart"
-Made[24].Size = Vector3.new(48.00000,43.00000,37.00000)
-Made[24].CFrame = CFrame.new(8.00000,80.50000,85.50000,1.00000,0.00000,0.00000,0.00000,1.00000,0.00000,0.00000,0.00000,1.00000)
-Made[24].Color = Color3.new(0.63922,0.63529,0.64706)
-Made[24].Material = Enum.Material.Plastic
-Made[24].Transparency = 0.00000
-Made[24].Reflectance = 0.00000
-Made[24].CanCollide = true
-Made[24].Anchored = true
-Made[24].MeshId = "rbxassetid://436232509"
-Made[24].TextureID = ""
-Made[24].Parent = Made[2]
-
 Made[25] = Instance.new("Part")
 Made[25].Name = "Part10"
 Made[25].Size = Vector3.new(94.00100,64.00000,2.00000)
