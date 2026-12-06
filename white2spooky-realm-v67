@@ -1409,27 +1409,27 @@ if P[473] then task.spawn(function()
 end) end
 if P[509] then task.spawn(function()
     createDecal(endpoint, P[509], Enum.NormalId.Top)
-    setDecalTex(endpoint, P[509], "rbxthumb://type=Asset&id=4586610626&w=420&h=420", Enum.NormalId.Top)
+    setDecalTex(endpoint, P[509], "rbxassetid://7851010369", Enum.NormalId.Top)
 end) end
 if P[511] then task.spawn(function()
     createDecal(endpoint, P[511], Enum.NormalId.Top)
-    setDecalTex(endpoint, P[511], "rbxthumb://type=Asset&id=4586610626&w=420&h=420", Enum.NormalId.Top)
+    setDecalTex(endpoint, P[511], "rbxassetid://7851010369", Enum.NormalId.Top)
 end) end
 if P[514] then task.spawn(function()
     createDecal(endpoint, P[514], Enum.NormalId.Top)
-    setDecalTex(endpoint, P[514], "rbxthumb://type=Asset&id=4586610626&w=420&h=420", Enum.NormalId.Top)
+    setDecalTex(endpoint, P[514], "rbxassetid://7851010369", Enum.NormalId.Top)
 end) end
 if P[516] then task.spawn(function()
     createDecal(endpoint, P[516], Enum.NormalId.Top)
-    setDecalTex(endpoint, P[516], "rbxthumb://type=Asset&id=4586610626&w=420&h=420", Enum.NormalId.Top)
+    setDecalTex(endpoint, P[516], "rbxassetid://7851010369", Enum.NormalId.Top)
 end) end
 if P[518] then task.spawn(function()
     createDecal(endpoint, P[518], Enum.NormalId.Top)
-    setDecalTex(endpoint, P[518], "rbxthumb://type=Asset&id=4586610626&w=420&h=420", Enum.NormalId.Top)
+    setDecalTex(endpoint, P[518], "rbxassetid://7851010369", Enum.NormalId.Top)
 end) end
 if P[527] then task.spawn(function()
     createDecal(endpoint, P[527], Enum.NormalId.Back)
-    setDecalTex(endpoint, P[527], "rbxthumb://type=Asset&id=70815402043070&w=420&h=420", Enum.NormalId.Back)
+    setDecalTex(endpoint, P[527], "rbxassetid://7851010369", Enum.NormalId.Back)
 end) end
 task.wait(0.3)
 if P[376] then task.spawn(function()
